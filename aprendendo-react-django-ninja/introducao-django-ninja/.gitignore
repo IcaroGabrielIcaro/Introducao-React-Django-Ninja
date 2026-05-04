@@ -1,0 +1,7 @@
+db.sqlite3
+aula_ninja/__pycache__/
+cadastro/__pycache__/
+cadastro/migrations/
+env/
+sim/__pycache__/
+sim/migrations/
