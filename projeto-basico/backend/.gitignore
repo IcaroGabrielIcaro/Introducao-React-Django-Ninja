@@ -1,0 +1,4 @@
+simple_project/__pycache__/
+api/__pycache__/
+api/migrations/
+env/
